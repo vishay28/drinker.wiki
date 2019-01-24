@@ -1,0 +1,7 @@
+# Welcome to the Wiki
+Here you will be able to find all the information on how to build, setup and control this drinks project.
+Here are some quick links to get you started:
+  * Building the machine
+  * Getting the software running
+  * The Database
+  * The API
