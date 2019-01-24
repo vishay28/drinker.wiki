@@ -4,4 +4,4 @@ Here are some quick links to get you started:
   * [Building the machine](https://github.com/vishay28/drinker/wiki/Building-the-machine)
   * Getting the software running
   * The Database
-  * The API
+  * [The API](https://github.com/vishay28/drinker/wiki/The-API)
